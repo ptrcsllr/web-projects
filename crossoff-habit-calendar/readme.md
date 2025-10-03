@@ -1,0 +1,1 @@
+This is the project for a website where use can cross-off a date in the calendar for every day they completed a habit that they are trying to apply in their daily lives

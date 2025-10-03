@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<head></head>
+
+<body>
+    <!-- NaVigation bar starts here -->
+    <div>
+        <span>
+            <!-- Add a logo here -->
+            <!-- <img src="#" alt="logo" /> -->
+        </span>
+        <span><a href="./index.html">Home</a></span>
+        <span><a href="./about.html">About</a></span>
+        <span><a href="./contact.html">Contact</a></span>
+    </div>
+    <!-- Navigation bar ends here -->
+    <h1> Let’s build something impactful together.</h1>
+
+    <!-- Contact form starts here -->
+     <center>
+    <fieldset>
+        <legend>Send me a message</legend>
+        <form>
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" size="20">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" size="20"> <br /> <br />
+
+        <label for="contact-purpose">Contact Purpose:</label>
+        <input type="text" list="contact-purpose-choices" id="contact-purpose" name="contact-purpose" size="43"> <br/> <br/>
+
+        <label for="subject">Subject:</label>
+        <input type="text" id="subject" name="subject" size="51"> <br /> <br />
+        
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" cols="50" rows="5"></textarea> <br /> <br />
+
+        <input type="submit" value="Submit">
+    </form>
+    </fieldset>
+
+    <!-- Datalist for contact purpose choices -->
+    <datalist id="contact-purpose-choices">
+        <option value="General Inquiry"></option>
+        <option value="Job Opportunity"></option>
+        <option value="Inteview Invite"></option>
+        <option value="Other"></option>
+    </datalist>
+     </center>
+    <!-- Contact form ends here -->
+
+    <hr/>
+
+    <!-- Preview the form -->
+     <fieldset>
+        <legend>Form Preview</legend>
+        <p>
+            <!-- XXX not yet working. Need to add script to handle the real time updating of the output -->
+            <output for="subject"></output>
+        </p>
+     </fieldset>
+
+     <p><mark>ADD SOCIALS HERE -- LINKEDIN, GITHUB, etc</mark></p>
+</body>
+<footer>
+    <div>
+        <h6>This is the footer section</h6>
+    </div>
+</footer>
+
+</html>
